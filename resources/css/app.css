@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+}
+
+body {
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-pixel, .font-display {
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+  letter-spacing: -0.01em;
+}
+
+@utility pixel-border {
+  border-width: 1px;
+  border-style: solid;
+  border-color: #E2E7DE;
+}
+
+@utility pixel-card {
+  border-width: 1px;
+  border-style: solid;
+  border-color: #E2E7DE;
+  background-color: white;
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+}
+
+@utility btn-pixel {
+  font-weight: 500;
+  font-size: 0.875rem;
+  padding: 0.625rem 1rem;
+  background-color: #1F5C43;
+  color: white;
+  border-radius: 0.5rem;
+  display: inline-block;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+@utility btn-pixel-outline {
+  font-weight: 500;
+  font-size: 0.875rem;
+  padding: 0.625rem 1rem;
+  background-color: white;
+  color: #1F5C43;
+  border: 1px solid #C7D1C3;
+  border-radius: 0.5rem;
+  display: inline-block;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+@utility btn-pixel-danger {
+  font-weight: 500;
+  font-size: 0.875rem;
+  padding: 0.625rem 1rem;
+  background-color: #B3413E;
+  color: white;
+  border-radius: 0.5rem;
+  display: inline-block;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+@utility input-pixel {
+  width: 100%;
+  background-color: white;
+  color: #22291F;
+  border: 1px solid #D7DED2;
+  border-radius: 0.5rem;
+  padding: 0.625rem 0.875rem;
+}
+
+@utility label-pixel {
+  font-size: 11px;
+  font-weight: 600;
+  color: #5B6459;
+  margin-bottom: 0.375rem;
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+@utility stat-card {
+  border-width: 1px;
+  border-style: solid;
+  border-color: #E2E7DE;
+  background-color: white;
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  padding: 1.25rem;
+}
+
+@utility badge-pixel {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+  padding: 0.25rem 0.625rem;
+  border-radius: 9999px;
+  border-width: 1px;
+}
+
+.table-pixel th {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #5B6459;
+  background-color: #F6F7F3;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #E2E7DE;
+}
+
+.table-pixel td {
+  padding: 0.875rem 1rem;
+  border-bottom: 1px solid #EEF1EC;
+  color: #33392F;
+  font-size: 0.875rem;
+}
+
+.table-pixel tbody tr:hover {
+  background-color: #FAFBF8;
+}
+
+.table-pixel tbody tr:last-child td {
+  border-bottom: none;
+}
